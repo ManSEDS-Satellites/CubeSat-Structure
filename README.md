@@ -1,1 +1,1 @@
-# CubeSat 3U Structure
+# CubeSat Structure
